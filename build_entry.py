@@ -38,7 +38,12 @@ def load_square_master(path):
 
 
 def finish_for_thumbnail(image):
-    """Resize to the gate and give the colours thumbnail-sized punch."""
+    """Resize to the gate and give the colours thumbnail-sized punch.
+
+    The lift is deliberately small: the render already carries the joke
+    (towel turbans, cucumber eyes, bubbling jar), and over-processing a
+    night scene only crushes the bulb's warm glow into the dark.
+    """
     image = image.resize((GATE_PIXELS, GATE_PIXELS), Image.LANCZOS)
     image = ImageEnhance.Color(image).enhance(1.06)
     image = ImageEnhance.Contrast(image).enhance(1.03)

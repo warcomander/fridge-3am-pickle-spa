@@ -43,4 +43,4 @@ writeFileSync(destPath, bytes);
 if (statSync(destPath).size !== bytes.length) {
   throw new Error('entry.png did not copy whole -- refusing to leave a partial output');
 }
-console.log(`wrote ${destPath} (${bytes.length} bytes)`);
+console.log(`wrote ${destPath} (${bytes.length} bytes) -- brine and unwind`);
